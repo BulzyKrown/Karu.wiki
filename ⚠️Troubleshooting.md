@@ -32,7 +32,7 @@ By default, karu brings the necessary permissions to operate smoothly on the ser
 `A:` You can invite her from the following link: [Click me!](https://discord.com/oauth2/authorize?client_id=413909677252935680&permissions=321632&redirect_uri=https%3A%2F%2Fdiscord.gg%2FSYYBU2F&response_type=code&scope=bot)
 
 `Q:` **How do I get the bot to work?**  
-`A:` Once in your server, you can use the default bot prefix of `k-` to use commands. In order to see all of Karu's available commands use the command `//help`.
+`A:` Once in your server, you can use the default bot prefix of `k-` to use commands. In order to see all of Karu's available commands use the command `k-help`.
 
 `Q:` **How do I use NSFW commands in my server?**  
 `A:` To use Karu's NSFW commands, you must first set specific text channels to nsfw.
