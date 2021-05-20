@@ -1,6 +1,6 @@
 # Welcome to the **Karu** Wiki!!
 
-<img align="right" src="https://cdn.discordapp.com/attachments/687883311657254933/797401192006287370/0aa452e69e93c96ae421bafe331fbdc9.png?size=4096" width="200">
+<img align="right" src="https://media.discordapp.net/attachments/798017988959535124/844954149819908136/avatar.png" width="200">
 
 ##  [🎀 About Karu](https://github.com/BulzyKrown/Karu/wiki/%F0%9F%8E%80-About-Karu)
 _J-just a little b-bi-bit of information about me uwu_
