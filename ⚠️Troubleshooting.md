@@ -1,3 +1,5 @@
+It may happen at some point that karu is unable to execute any of the commands in the correct way. Although we have tried to patch up all the errors of this type, we are not exempt from having missed a few mistakes, so here we will show you how to solve them.
+
 ### How to fix <img align="left" src="https://cdn.discordapp.com/emojis/568377005805142017.png" width="20">
 By default, karu brings the necessary permissions to operate smoothly on the server. In case you do not have these permissions, you can add them in a role or within the channel where the bot will be used.
 
