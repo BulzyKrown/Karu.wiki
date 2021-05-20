@@ -1,4 +1,4 @@
-# Welcome to the **Karu** Wiki!
+# Welcome to the **Karu** Wiki!!
 
 <img align="right" src="https://cdn.discordapp.com/attachments/687883311657254933/797401192006287370/0aa452e69e93c96ae421bafe331fbdc9.png?size=4096" width="200">
 
