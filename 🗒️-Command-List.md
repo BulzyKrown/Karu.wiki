@@ -3,304 +3,447 @@ When reading on how to use a command, there are fields that are required to use 
 ## 🔎Searching for a Command
 Instead of making you waste your time and scroll through every command for one specific command, we have a Chart down below that you can click on and go to a command for it's Variable(s) and Description. :D
 
-
+❗ **Documentation version:** `0.7.13`
 
 |Category|Description|Go to|Commands|
 |--|--|--|--|
 |Fun|Many commands to have fun with your friends!|[Go](#fun-commands)| [achievement](#achievement), [avatar](#avatar), [captcha](#captcha), [cat](#cat), [delete](#delete), [dog](#dog), [magik](#magik), [memehub](#memehub), [neko](#neko), [thinking](#thinking), [transformice](#transformice), [wasted](#wasted), [8ball](#8ball), [bola8](#bola8)| 
-Util|Any command of information about something will be available in this category|[Go](#info-commands)|[covid](#covid), [infoinv](#infoinv), [invite](#invite), [ping](#ping), [serverinfo](#servesrinfo), [userinfo](#userinfo), [say](#say), [embed](#embed)|
+Util|Any command of information about something will be available in this category|[Go](#info-commands)|[covid](#covid), [infoinv](#infoinv), [invite](#invite), [ping](#ping), [serverinfo](#serverinfo), [userinfo](#userinfo), [say](#say), [embed](#embed)|
 Reaction|React to what your friends say!|[Go](#reaction-commands)|[blush](#blush), [cry](#cry), [dab](#dab), [eat](#eat), [dance](#dance), [doubt](#doubt), [disgust](#disgust), [laugh](#laugh)|
-|Interaction| The commands in this category can adapt the message for more than one person owo |[Go](#interaction-commands)|[bite](#bite), [hug](#hug), [kill](#kill), [kiss](#kiss), [lick](#lick), [pat](#pat), [slap](#slap), [shoot](#shoot), [cuddle](#cuddle), tickle, poke|
-|NSFW|Check this category at your own risk|[Go](#nsfw-commands)|[boobs](#boobs), [fuck](#fuck),  [rule34](#rule34), [spank](#spank), hanal, blowjob, hclassic, hgirls, hboobs, hneko, phose, hpussy, yuri
+|Interaction| The commands in this category can adapt the message for more than one person owo |[Go](#interaction-commands)|[bite](#bite), [hug](#hug), [kill](#kill), [kiss](#kiss), [lick](#lick), [pat](#pat), [slap](#slap), [shoot](#shoot), [cuddle](#cuddle), [tickle](#tickle), [poke](#poke)|
+|NSFW|Check this category at your own risk|[Go](#nsfw-commands)|[boobs](#boobs), [fuck](#fuck),  [rule34](#rule34), [spank](#spank), [hanal](#hanal), [blowjob](#blowjob), [hclassic](#hclassic), [hgirls](#hgirls), [hboobs](#hboobs), [hneko](#hneko), [phose](#phose), [hpussy](#hpussy), [yuri](#yuri)
 
+⚠️Note: In the NSFW category, you are responsible for opening the links. You are already warned that they contain adult content.
 
-## [🔺](#%EF%B8%8Fimportant)Fun Commands 
-#### `k-achievement`
+## [🔺](#%EF%B8%8Fimportant)Fun Commands
+
+#### `achievement`
+- Base: `k-achievement`
 - Alias: `minecraft`, `mine`, `achieve`
 - Description: Achievement unlock (minecraft).
-- Usage: <Text 1 | Text 2>
+- Usage: < Text 1 | Text 2 >
 
-    ![Example](https://cdn.discordapp.com/attachments/687883311657254933/826935012166598666/unknown.png)
+![Example](https://github.com/BulzyKrown/Karu/blob/main/assests/fun/Minecraft.gif)
 
-#### `k-avatar`
+#### `avatar`
+- Base: `k-avatar`
 - Alias: `av`
 - Description: Shows the avatar of you or some user.
-- Usage: [mention / ID]
+- Usage: [ mention / ID ]
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826935151115239504/unknown.png)
+![Example here](https://raw.githubusercontent.com/BulzyKrown/Karu/main/assests/fun/Avatar.gif)
 
-#### `k-captcha`
+#### `captcha`
+- Base: `k-captcha`
 - Alias: `norobot`
 - Description: Captcha bot.
-- Usage: [Text]
+- Usage: [ Text ]
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826935707091468308/unknown.png)
+![Example here](https://raw.githubusercontent.com/BulzyKrown/Karu/main/assests/fun/Captcha.png)
 
-#### `k-cat`
+#### `cat`
+- Base: `k-cat`
 - Alias: `c`, `meow`, `kitty`, `kittens`, `gatos`
 - Description: Show pictures of kittens.
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826935917012713502/unknown.png)
+![Example here](https://raw.githubusercontent.com/BulzyKrown/Karu/main/assests/fun/Cat.png)
 
-#### `k-delete`
+#### `delete`
+- Base: `k-delete` 
 - Alias: `dthis`
 - Description: Delete this.
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826936539916271666/unknown.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/fun/Delete_this.png)
 
-#### `k-dog`
+#### `dog`
+- Base: `k-dog`
 - Alias: `dg`, `woof`, `inu`, `perros`, `perro`
 - Description: Show pictures of puppies. 
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826936822415753257/unknown.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/fun/Dog.png)
 
-#### `k-magik`
+#### `magik`
+- Base: `k-magik`
 - Description: Distort images. (png, jpeg, NO GIF)
-- Usage: <Image/URL/Mention>
+- Usage: < Image/URL/Mention >
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826936999498874910/unknown.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/fun/Magik.gif)
 
-#### `k-memehub`
+#### `memehub`
+- Base: `k-memehub`
 - Alias: `mhub`
 - Description: PH meme.
-- Usage: <Text1 | Text 2>
+- Usage: < Text1 | Text 2 >
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826937247168856094/unknown.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/fun/Memehub.png)
 
-#### `k-neko`
+#### `neko`
+- Base: `k-neko`
 - Alias: `fgirl`, `cgirl`
 - Description: It shows pictures of girls with little ears.
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826937397911486534/unknown.png)
+![Example here](https://raw.githubusercontent.com/BulzyKrown/Karu/main/assests/fun/Neko.png)
 
-#### `k-thinking`
+#### `thinking`
+- Base: `k-thinking`
 - Alias: `thinkemoji`
 - Description: Random emoji 🤔
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826937650597986324/unknown.png)
+![Example here](https://raw.githubusercontent.com/BulzyKrown/Karu/main/assests/fun/Thinking.gif)
 
-#### `k-transformice`
+#### `transformice`
+- Base: `k-transformice`
 - Alias: `tf`, `tpic`
 - Description: Displays images to use as a profile picture.
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826938661731041320/unknown.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/fun/Transformice.png)
 
-#### `k-wasted`
+#### `wasted`
+- Base: `k-wasted`
 - Description: Bruh, no need to explain.
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826947030164570122/ezgif.com-gif-maker.gif)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/fun/Wasted.gif)
 
-#### `k-8ball`
+#### `8ball`
+- Base: `k-8ball`
 - Alias: `lucky`,`8b`
 - Description: You want me to guess your future? **ENGLISH ONLY VERSION**
-- Usage: <Text>
+- Usage: < Text >
 
-![Example here](https://cdn.discordapp.com/attachments/687883311657254933/826947296176242698/unknown.png)
+![Example here](https://raw.githubusercontent.com/BulzyKrown/Karu/main/assests/fun/8Ball.png)
 
-#### `k-bola8`
+#### `bola8`
+- Base: `k-bola8`
 - Alias: `b8`
 - Description: ¿Quieres que adivine tu futuro? **SPANISH ONLY VERSION**
-- Usage: <Text>
+- Usage: < Text >
 
-![Example](https://cdn.discordapp.com/attachments/687883311657254933/826947536748806174/unknown.png)
+![Example](https://raw.githubusercontent.com/BulzyKrown/Karu/main/assests/fun/Bola8.png)
 
 ## [🔺](#%EF%B8%8Fimportant)Info commands
-#### `k-covid`
+
+#### `covid`
+- Base: `k-covid`
 - Alias: `cov`, `corona`, `coronavirus`
 - Description: Displays information regarding covid-19 statistics.
-- Usage: [City/Country/Global]
+- Usage: [ City/Country/Global ]
 
-![Example here](https://i.imgur.com/yi51LbZ.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Covid.png)
 
-#### `k-infoinv`
+#### `infoinv`
+- Base: `k-infoinv`
 - Alias: `ii`
 - Description: Review information from a Discord Invitation.
-- Usage: <discord.gg link / Code>
+- Usage: < discord.gg link / code >
 
-![Example here](https://i.imgur.com/a0WxQEI.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/InviteInfo.gif)
 
-#### `k-invite`
+#### `invite`
+- Base: `k-invite`
 - Alias: `inv`, `share`, `invitar`
 - Description: Invite the bot or join the Support Server with the links that Karu will show you.
 
-![Example here](https://i.imgur.com/BCj84tO.gif)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Invite.gif)
 
-#### `k-ping`
+#### `ping`
+- Base: `k-ping`
 - Alias: `p`, `pong`
 - Description: Displays the latency of the bot with the Discord API and the time it takes to send the message from the Karu server.
 
-![Example here](https://i.imgur.com/l0deP6x.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Ping.png)
 
-#### `k-serverinfo`, 
+#### `serverinfo`
+- Base: `k-serverinfo`
 - Alias: `sinfo`, `si`, `server`
 - Description: View current server information. 
 
-![Example here](https://i.imgur.com/uq5QQX2.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Serverinfo.gif)
 
-#### `k-userinfo`
+#### `userinfo`
+- Base: `k-userinfo`
 - Alias: `uinfo`, `ui`
 - Description: View your information inside the server or a user's.
-- Usage: [Mention/ID]
+- Usage: [ Mention/ID ] [ --perms ]
 
-![Example here](https://i.imgur.com/8wV7HTe.png)
+![Example 1 here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Userinfo%201.png)
+![Example 2 here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Userinfo%202.png)
 
-#### `k-say`
+#### `say`
+- Base: `k-say`
 - Alias: `send`
 - Description: You can send a message through me
-- Usage: <Text>
+- Usage: < Text >
 
-![Example here](https://i.imgur.com/6IHZdr6.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Say.gif)
 
-### `k-embed`
+### `embed`
+- Base: `k-embed`
 - Alias: `embedsay`, `esay`
 - Description: Send an embedded message through Karu
-- Usage: <Text>
+- Usage: < Text >
 
-![Example](https:k-cdn.discordapp.com/attachments/576905771691016212/797800959714787328/unknown.png)
+![Example](https://github.com/BulzyKrown/Karu/blob/main/assests/Util/Embed.png)
 
 ### [🔺](#%EF%B8%8Fimportant)Reaction Commands
-#### `k-blush`
+
+#### `blush`
+- Base: `k-blush`
 - Alias: `brr`, `bl`
 - Description: Are you blushing about something or someone?
 
-![Example here](https://i.imgur.com/MrENddN.gif)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Blush.gif)
 
-#### `k-cry`
+#### `cry`
+- Base: `k-cry`
 - Alias: `crying`, `llorar`, `sad`
 - Description: Don't feel sad, but if you are then use this command to express it.
 
-![Example here](https://i.imgur.com/yqCNKoZ.gif)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Cry.gif)
 
-#### `k-dab` 
+#### `dab`
+- Base: `k-dab`
 - Description: Make a dab.
 
-![Example here](https://i.imgur.com/8mesWBi.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Dab.png)
 
-#### `k-eat`
+#### `eat`
+- Base: `k-eat`
 - Alias: `nom`
 - Description: Did they make you want to eat?
 
-![Example here](https://i.imgur.com/oco9mLZ.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Eat.gif)
 
-#### `k-dance`
+#### `dance`
+- Base: `k-dance`
 - Description: You ever just start dancing like that because you did?
 
-![Example here](https://i.imgur.com/FA7T7gU.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Dance.gif)
 
-#### `k-doubt`
+#### `doubt`
+- Base: `k-doubt`
 - Alias: `?`
 - Description: Did someone say something and you don't know what they said or any idea what it is?
 
-![Example here](https://i.imgur.com/i79eeWr.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Doubt.png)
 
-#### `k-disgust`
+#### `disgust`
+- Base: `k-disgust`
 - Alias: `upset`
 - Description: Generate action: 'be upset'
 
-![Example here](https://i.imgur.com/90BdpSr.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Disgust.gif)
 
-#### `k-laugh`
+#### `laugh`
+- Base: `k-laugh`
 - Description: React with a laugh
 
-![Example here](https://i.imgur.com/B0ZI0iz.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/reaction/Laugh.gif)
 
 ## [🔺](#%EF%B8%8Fimportant)Interaction Commands
-#### `k-bite`
+
+#### `bite`
+- Base: `k-bite`
 - Description: Bite someone
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/CpKqadO.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Bite.gif)
 
-#### `k-hug` 
+#### `hug`
+- Base: `k-hug`
 - Description: Give hugs to one or more people
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/zFCWULF.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Hug.gif)
 
-#### `k-kill`
+#### `kill`
+- Base: `k-kill`
 - Description: Kills one or more people with this command
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/jlxpTiH.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Kill.gif)
 
-#### `k-kiss`
+#### `kiss`
+- Base: `k-kiss`
 - Description: Kiss one or more people
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/iI3tQvm.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Kiss.gif)
 
-#### `k-lick`
+#### `lick`
+- Base: `k-lick`
 - Description: Lick one or more people
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/ZIW1V0r.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Lick.gif)
 
-#### `k-pat`
+#### `pat`
+- Base: `k-pat`
 - Description: Caress one or more people
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/b35WjNK.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Pat.gif)
 
-#### `k-slap`
+#### `slap`
+- Base: `k-slap`
 - Description: Slap one or more people
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/MVHfUTj.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Slap.gif)
 
-#### `k-shoot`
+#### `shoot`
+- Base: `k-shoot`
 - Description: Take action to shoot
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/CDztdbZ.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Shoot.gif)
 
-#### `k-cuddle`
+#### `cuddle`
+- Base: `k-cuddle`
 - Description: To cuddle with someone
-- Usage: <@user> [@user2]
+- Usage: < @user > [ @user2 ]
 
-![Example here](https://i.imgur.com/UXR8JWk.png)
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Cuddle.gif)
+
+#### `tickle`
+- Base: `k-tickle`
+- Description: To tickle with someone
+- Usage: < @user > [ @user2 ]
+
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Tickle.gif)
+
+
+#### `poke`
+- Base: `k-poke`
+- Description: To poke with someone
+- Usage: < @user > [ @user2 ]
+
+![Example here](https://github.com/BulzyKrown/Karu/blob/main/assests/interaction/Poke.gif)
 
 ## [🔞](#%EF%B8%8Fimportant)NSFW Commands
-#### `k-boobs`
+
+#### `boobs`
+- Base: `k-hboobs`
 - Alias: `boob`
 - Description: Send images of boobs.
 
-[Example here](https://i.imgur.com/qIFaflk.png)
+<details>
+    <img src="https://i.imgur.com/mBqmJ6w.png" />
+</details>
 
-#### `k-egasm`
-- Alias: `emojigasm`, `gasm`
-- Description: Generates "gasm" emojis.
-
-[Example here](https://i.imgur.com/D5mpMWY.png)
-
-#### `k-fuck`
+#### `fuck`
+- Base: `k-fuck`
 - Alias: `bang`
 - Description: Fuck whoever you want.
-- Usage: <@User1> [@user2]
+- Usage: < @User1 > [ @user2 ]
 
-[Example here](https://i.imgur.com/t0QfAfv.png)
+<details>
+    <img src="https://i.imgur.com/W1XD1d9.gif" />
+</details>
 
-#### `k-hentai`
-- Alias: `hen`
-- Description: Send images of hentai according to your choice.
-- Variable: `list`, `rc` 
-- Usage: <String required> (Look at `k-hentai list` for what string to use)
-
-[Example here](https://i.imgur.com/RSYqnpv.png)
-
-#### `k-rule34`
+#### `rule34`
+- Base: `k-rule34`
 - Alias: `r34`, `34`, `rule`
 - Description: Send images of Rule34 according to your choice.
 - Variable(s): `rc`, `list`, `src`, `search`
 - Variable(s) 2: `--type`, `--limit`
-- Usage: <rancom, rc/list/src, search> [--type/--limit]
+- Usage: < random, rc/list/src, search > [ --type/--limit ]
 - Example: k-34 rc --type gif
 
-[Example here](https://i.imgur.com/wbHINRr.png)
+<details>
+    <img src="https://i.imgur.com/5ZkJEGL.png" />
+</details>
 
-#### `k-spank` 
+#### `spank`
+- Base: `k-spank`
 - Description: Spank whoever you want.
-- Usage: <@User1> [@User2]
+- Usage: < @User1 > [ @User2 ]
 
-[Example here](https://i.imgur.com/AXV0eFT.png)
+<details>
+    <img src="https://i.imgur.com/tGZxanI.gif" />
+</details>
 
-<br><br>                         _if you read all of that, sleepy says ily :D_
+#### `hanal`
+- Base: `k-hanal`
+- Description: NSFW Gif of "anal" (anime).
+
+<details>
+    <img src="https://i.imgur.com/f9Z5fdM.png" />
+</details>
+
+#### `blowjob`
+- Base: `k-blowjob`
+- Alias: `bjob`
+- Description: NSFW Gif of "Blow Job".
+
+<details>
+    <img src="https://i.imgur.com/UOlWyj2.gif" />
+</details>
+
+#### `hclassic`
+- Base: `k-hclassic`
+- Description: NSFW Gif of "Classic" (anime).
+
+<details>
+    <img src="https://i.imgur.com/rPaT2xN.png" />
+</details>
+
+#### `hgirls`
+- Base: `k-hgirls`
+- Alias: `hgirlssolo`
+- Description: NSFW Gif of "Girls Solo" (anime).
+
+<details>
+    <img src="https://i.imgur.com/pi9d7pS.png" />
+</details>
+
+#### `hboobs`
+- Base: `k-hboobs`
+- Alias: `hentaiboobs`, `tits`
+- Description: NSFW Gif of "Tits" (anime).
+
+<details>
+    <img src="https://i.imgur.com/nCBz4F6.png" />
+</details>
+
+#### `hneko`
+- Base: `k-hneko`
+- Alias: `neko_hentai`, `nekoh`
+- Description: NSFW Gif of "neko" (anime).
+
+<details>
+    <img src="https://i.imgur.com/idKCuGM.png" />
+</details>
+
+#### `hneko`
+- Base: `k-hneko`
+- Alias: `neko_hentai`, `nekoh`
+- Description: NSFW Gif/IMG of "neko" (anime).
+
+<details>
+    <img src="https://i.imgur.com/idKCuGM.png" />
+</details>
+
+#### `phose`
+- Base: `k-phose`
+- Alias: `pantyhose`, `hosiery`
+- Description: Delivery images of girls with pantyhose (anime).
+
+<details>
+    <img src="https://i.imgur.com/ojq7Nlk.png" />
+</details>
+
+#### `hpussy`
+- Base: `k-hpussy`
+- Description: NSFW Gif of "Pussy" (anime).
+
+<details>
+    <img src="https://i.imgur.com/e29CRAN.png" />
+</details>
+
+#### `yuri`
+- Base: `k-yuri`
+- Description: NSFW Gif of "Yuri" (anime).
+
+<details>
+    <img src="https://i.imgur.com/EAautEo.gif" />
+</details>
