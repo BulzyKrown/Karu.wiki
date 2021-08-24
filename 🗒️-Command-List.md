@@ -414,15 +414,6 @@ Reaction|React to what your friends say!|[Go](#reaction-commands)|[blush](#blush
     <img src="https://i.imgur.com/idKCuGM.png" />
 </details>
 
-#### `hneko`
-- Base: `k-hneko`
-- Alias: `neko_hentai`, `nekoh`
-- Description: NSFW Gif/IMG of "neko" (anime).
-
-<details>
-    <img src="https://i.imgur.com/idKCuGM.png" />
-</details>
-
 #### `phose`
 - Base: `k-phose`
 - Alias: `pantyhose`, `hosiery`
