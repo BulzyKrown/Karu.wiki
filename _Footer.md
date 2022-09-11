@@ -1,1 +1,1 @@
-![Support](https://discordapp.com/api/guilds/410613670322634754/widget.png?style=shield) ![Discord Bots](https://top.gg/api/widget/status/413909677252935680.svg?noavatar=true)
+![Support](https://discordapp.com/api/guilds/410613670322634754/widget.png?style=shield)
