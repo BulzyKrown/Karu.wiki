@@ -2,6 +2,7 @@
 When reading on how to use a command, there are fields that are required to use the command. Mandatory (in order to use the command) is labeled in between <> and optional arguments to go into the command are labeled inside of [].
 ## 🔎Searching for a Command
 Instead of making you waste your time and scroll through every command for one specific command, we have a Chart down below that you can click on and go to a command for it's Variable(s) and Description. :D
+[Help](https://github.com/BulzyKrown/Karu/wiki/%F0%9F%97%92%EF%B8%8F-Command-List.html)
 
 ❗ **Documentation version:** `0.7.13`
 
