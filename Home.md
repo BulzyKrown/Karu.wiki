@@ -10,3 +10,5 @@ _P-pl-please use me (/ω＼)_
 _Some information you need to know to use me ^ㅂ^_
 ##  [⚠️Troubleshooting](https://github.com/BulzyKrown/Karu/wiki/%E2%9A%A0%EF%B8%8FTroubleshooting)
 _I-In-Incase you are having troubles_
+
+[Help](https://github.com/BulzyKrown/Karu/wiki.html)
